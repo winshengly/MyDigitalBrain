@@ -8,6 +8,7 @@ updated: 2026-12-25 19:07
 description: 几种不同版本的提示词，用来将论文制作成ppt。
 tags:
   - 提示词
+  - prompt
   - PPT
   - skill
 ---
